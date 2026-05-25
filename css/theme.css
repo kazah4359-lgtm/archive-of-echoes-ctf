@@ -1,0 +1,5 @@
+:root{
+  /* sig-* are not colors. Read hex bytes. */
+  --sig-1:#72; --sig-2:#61; --sig-3:#76; --sig-4:#65; --sig-5:#6e;
+  --accent:#67e8f9; --danger:#fb7185; --bg:#07111f; --panel:#0f1b2d;
+}

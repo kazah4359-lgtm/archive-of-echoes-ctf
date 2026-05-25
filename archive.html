@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Закрытый архив</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+  <main class="card wide">
+    <div id="seal" class="seal" title="Печать архива">
+      <img src="assets/seal.png" alt="шумовая печать архива">
+    </div>
+    <h1>Закрытый архив</h1>
+    <p>Код не хранится открытым текстом. Найдите три фрагмента ключа и расшифруйте локальную капсулу.</p>
+    <ol class="clues">
+      <li>Тема страницы содержит не только цвета; иногда байты маскируются под оформление.</li>
+      <li>Печать архива выглядит шумной, но повторяющийся младший бит может говорить тише пикселей.</li>
+      <li>Последний фрагмент связан с состоянием браузера после правильного взаимодействия с архивом.</li>
+    </ol>
+    <label class="key-label">Ключ архива
+      <input id="key" placeholder="фрагмент1-фрагмент2-фрагмент3" autocomplete="off" spellcheck="false">
+    </label>
+    <button id="unlock">Открыть архив</button>
+    <pre id="result" aria-live="polite">Ожидание ключа...</pre>
+    <details>
+      <summary>Правила CTF</summary>
+      <p>Это локальная white-hat задача. Работайте только с этим статическим сайтом: HTML, CSS, JS, изображениями, зашифрованным архивом и данными браузера для этой страницы.</p>
+      <p>Не атакуйте GitHub, аккаунты, посетителей, браузерные уязвимости или сторонние сайты. Внешние запросы и секреты для решения не нужны.</p>
+    </details>
+  </main>
+  <script src="js/crypto-check.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

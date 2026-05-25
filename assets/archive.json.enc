@@ -1,0 +1,10 @@
+{
+  "v": 1,
+  "alg": "PBKDF2-SHA256+AES-GCM",
+  "iterations": 120000,
+  "aad": "archive-of-echoes-v1",
+  "salt": "ZshTA/ni3uFY+dgl3lgaKw==",
+  "iv": "FWIpqBfWYOO3nIqJ",
+  "ciphertext": "cq7rS3wo8vM3kGK4IoAzyXG4AG2lN42g2n5p/vh3+dN0WO/4898oY3me",
+  "sha256": "8e495cfa2ac9ce7d8f9c9da43bd98ade262c32ed339ac98e925b2f58c394aeee"
+}

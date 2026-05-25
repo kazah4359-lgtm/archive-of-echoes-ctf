@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /archive.html
+# old-index: /sitemap.xml
